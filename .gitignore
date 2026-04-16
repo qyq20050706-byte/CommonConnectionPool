@@ -1,0 +1,24 @@
+﻿# Visual Studio 缓存/临时文件
+.vs/
+*.suo
+*.user
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+*.lastbuildstate
+*.recipe
+*.VC.db
+*.ipch
+
+# 编译产物（绝对不要上传GitHub）
+x64/
+Debug/
+Release/
+*.exe
+*.dll
+
+# 其他临时文件
+*.tmp
+*.temp
